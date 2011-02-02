@@ -34,5 +34,14 @@ NexusOne/CM6.1 as root... creating a 50 megabyte "secretagentman.mp3" file on th
 ### Just to Mount Existing
 1. mknod /dev/loop0 b 7 0
 2. losetup /dev/loop0 /mnt/sdcard/secretagentman.mp3
-3. cryptsetup luksOpen /dev/loop0 secretagentman
+3. cryptsetup luksOpen /dev/loop0 secretagentman 
 4. mount /dev/mapper/secretagentman /mnt/sdcard/secretagentman
+
+### To Unmount and close 
+1. umount /mnt/sdcard/secretagentman
+2. cryptsetup luksClose secretagentman
+
+### To delete secured image
+1. First umount and close (see above)
+2. rm /mnt/sdcard/secretagentman.mp3
+
