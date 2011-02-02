@@ -9,6 +9,7 @@ This project is the port of LUKS to Android. To use the instructions below you m
 * get the sources: `git clone git://github.com/guardianproject/LUKS.git`
 * `cd LUKS/external`
 * `make`
+* `adb push sbin/cryptsetup.static /data/local/cryptsetup`
 * For more info, read the [README](https://github.com/guardianproject/LUKS/blob/master/external/README)
 
 ##Reference
