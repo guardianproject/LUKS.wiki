@@ -1,12 +1,10 @@
-
-***
 Credit to the original hackers no this effort
+
 * AndroidVoid: https://androidvoid.wordpress.com/2009/09/30/android-encryption-using-cryptsetup-and-luks/
 * sigkill1337: http://forum.xda-developers.com/showthread.php?t=866131
 
 
 
-***
 ##Usage
 
 NexusOne/CM6.1 as root... creating a 50 megabyte "secretagentman.mp3" file on the sdcard to store our encrypted file system
