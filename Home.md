@@ -17,7 +17,7 @@ _Credit and a big thanks to the original hackers on this effort_
 
 ##Usage
 
-NexusOne/CM6.1 as root... creating a 50 megabyte "secretagentman.mp3" file on the sdcard to store our encrypted file system
+NexusOne/CM6.1 as root... creating a 50 megabyte "secretagentman.mp3" file on the sdcard to store our encrypted file system. The commands below can be issues via adb shell or terminal and require root permission. We are working on a GUI.
 
 ### First Time Setup
 1. dd if=/dev/zero of=/mnt/sdcard/secretagentman.mp3 bs=1M count=50000000
