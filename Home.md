@@ -1,21 +1,14 @@
 Welcome to the LUKS wiki!
 
+NexusOne/CM6.1 as root... creating a "secretagentman.mpg" file on the sdcard to store our encrypted file system
 
-NexusOne/CM6.1 as root:
-
-> > mknod /dev/loop0 b 7 0
- > losetup /dev/loop0 /mnt/sdcard/test.img
- > cryptsetup luksFormat -c aes-plain /dev/loop0
-> >  ./cryptsetup luksOpen /dev/loop0 crypttest
- ./cryptsetup status crypttest
- /dev/mapper/crypttest is active.
-   type:  LUKS1
-   cipher:  aes-cbc-plain
-   keysize: 256 bits
-   device:  /dev/loop0
-   offset:  4096 sectors
-   size:    2093056 sectors
-   mode:    read/write
-> >  mke2fs -O uninit_bg,resize_inode,extent,dir_index -L DroidCrypt0 -FF
+1. dd if=/dev/zero of=/mnt/sdcard/secretagentman.mp3 bs=1M count=16
+2. mknod /dev/loop0 b 7 0
+3. losetup /dev/loop0 /mnt/sdcard/secretagentman.mp3
+4. cryptsetup luksFormat -c aes-plain /dev/loop0
+5. cryptsetup luksOpen /dev/loop0 secretagentman
+6. cryptsetup status secretagentman
+7. mke2fs -O uninit_bg,resize_inode,extent,dir_index -L DroidCrypt0 -FF
 /dev/mapper/crypttest
- > mount /dev/mapper/crypttest /data/foo
+8. mkdir /mnt/sdcard/secretagentman
+8. mount /dev/mapper/secretagentman /data/secretagentman
