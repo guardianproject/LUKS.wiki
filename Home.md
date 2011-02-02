@@ -8,7 +8,7 @@ This project is the port of LUKS to Android.
 
 * Linux Unified Key Setup: [[http://code.google.com/p/cryptsetup/]]
 
-Credit to the original hackers no this effort
+_Credit and a big thanks to the original hackers on this effort_
 
 * AndroidVoid: [[https://androidvoid.wordpress.com/2009/09/30/android-encryption-using-cryptsetup-and-luks/]]
 * sigkill1337: [[http://forum.xda-developers.com/showthread.php?t=866131]]
