@@ -2,6 +2,7 @@ Welcome to the LUKS wiki!
 
 NexusOne/CM6.1 as root... creating a "secretagentman.mpg" file on the sdcard to store our encrypted file system
 
+First Time Setup
 1. dd if=/dev/zero of=/mnt/sdcard/secretagentman.mp3 bs=1M count=16
 2. mknod /dev/loop0 b 7 0
 3. losetup /dev/loop0 /mnt/sdcard/secretagentman.mp3
@@ -11,4 +12,10 @@ NexusOne/CM6.1 as root... creating a "secretagentman.mpg" file on the sdcard to 
 7. mke2fs -O uninit_bg,resize_inode,extent,dir_index -L DroidCrypt0 -FF
 /dev/mapper/crypttest
 8. mkdir /mnt/sdcard/secretagentman
-8. mount /dev/mapper/secretagentman /data/secretagentman
+8. mount /dev/mapper/secretagentman /mnt/sdcard/secretagentman
+
+Just to Mount Existing
+1. mknod /dev/loop0 b 7 0
+2. losetup /dev/loop0 /mnt/sdcard/secretagentman.mp3
+3. cryptsetup luksOpen /dev/loop0 secretagentman
+4. mount /dev/mapper/secretagentman /mnt/sdcard/secretagentman
