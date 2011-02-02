@@ -8,7 +8,7 @@ This project is the port of LUKS to Android. To use the instructions below you m
 * set up the [Android NDK](http://developer.android.com/sdk/ndk/index.html) on your computer
 * get the sources: `git clone git://github.com/guardianproject/LUKS.git`
 * `cd LUKS/external`
-* `make`
+* `make NDK_ROOT=/usr/local/android-ndk-r5` (or change the path to where you put the folder)
 * `adb push sbin/cryptsetup.static /data/local/cryptsetup`
 * For more info, read the [README](https://github.com/guardianproject/LUKS/blob/master/external/README)
 
