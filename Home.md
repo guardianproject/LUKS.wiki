@@ -6,6 +6,7 @@ This project is the port of LUKS to Android. To use the instructions below you m
 
 ## Build Steps
 * set up the [Android NDK](http://developer.android.com/sdk/ndk/index.html) on your computer
+* install required software: `sudo apt-get install autoconf automake libtool autopoint git make patch`
 * get the sources: `git clone git://github.com/guardianproject/LUKS.git`
 * `cd LUKS/external`
 * `make NDK_ROOT=/usr/local/android-ndk-r5` (or change the path to where you put the folder)
