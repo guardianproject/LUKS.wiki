@@ -2,7 +2,17 @@
 
 LUKS is the standard for Linux hard disk encryption. By providing a standard on-disk-format, it does not only facilitate compatibility among distributions, but also provides secure management of multiple user passwords. In contrast to existing solution, LUKS stores all setup necessary setup information in the partition header, enabling the user to transport or migrate his data seamlessly.
 
-This project is the port of LUKS to Android. To use the instructions below you must build it from source first.
+This project is the port of LUKS to Android.
+
+##Reference
+
+* Linux Unified Key Setup: [[http://code.google.com/p/cryptsetup/]]
+
+_Credit and a big thanks to the original hackers on this effort_
+
+* AndroidVoid: [[https://androidvoid.wordpress.com/2009/09/30/android-encryption-using-cryptsetup-and-luks/]]
+* sigkill1337: [[http://forum.xda-developers.com/showthread.php?t=866131]]
+
 
 ## Build Steps
 * set up the [Android NDK](http://developer.android.com/sdk/ndk/index.html) on your computer
@@ -13,14 +23,7 @@ This project is the port of LUKS to Android. To use the instructions below you m
 * `adb push sbin/cryptsetup.static /data/local/cryptsetup`
 * For more info, read the [README](https://github.com/guardianproject/LUKS/blob/master/external/README)
 
-##Reference
-
-* Linux Unified Key Setup: [[http://code.google.com/p/cryptsetup/]]
-
-_Credit and a big thanks to the original hackers on this effort_
-
-* AndroidVoid: [[https://androidvoid.wordpress.com/2009/09/30/android-encryption-using-cryptsetup-and-luks/]]
-* sigkill1337: [[http://forum.xda-developers.com/showthread.php?t=866131]]
+Or you can download our binary: [cryptsetup (right-click and download)](https://github.com/guardianproject/LUKS/raw/master/app/LUKSApp/assets/cryptsetup)
 
 
 
