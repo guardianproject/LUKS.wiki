@@ -53,3 +53,6 @@ NexusOne/CM6.1 as root... creating a 50 megabyte "secretagentman.mp3" file on th
 1. First umount and close (see above)
 2. rm /mnt/sdcard/secretagentman.mp3
 
+### Ways to improve security of file and mount directory
+* Store the file and folder as hidden files: /mnt/sdcard/.temp.file and the mount point /mnt/sdcard/.temp
+* Change the permissions to root read only on the hidden file /mnt/sdcard/.temp.file
