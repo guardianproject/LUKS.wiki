@@ -20,7 +20,7 @@ _Credit and a big thanks to the original hackers on this effort_
 * get the sources: `git clone git://github.com/guardianproject/LUKS.git`
 * `cd LUKS/external`
 * `make NDK_ROOT=/usr/local/android-ndk-r5` (or change the path to where you put the folder)
-* `adb push sbin/cryptsetup.static /data/local/cryptsetup`
+* `adb push sbin/cryptsetup.static /data/local/bin/cryptsetup`
 * For more info, read the [README](https://github.com/guardianproject/LUKS/blob/master/external/README)
 
 Or you can download our binary: [cryptsetup (right-click and download)](https://github.com/guardianproject/LUKS/raw/master/app/LUKSApp/assets/cryptsetup)
@@ -39,9 +39,9 @@ NexusOne/CM6.1 as root... creating a 50 megabyte "secretagentman.mp3" file on th
 5. cryptsetup luksOpen /dev/loop0 secretagentman
 6. cryptsetup status secretagentman
 7. mke2fs -O uninit_bg,resize_inode,extent,dir_index -L DroidCrypt0 -FF
-/dev/mapper/crypttest
+/dev/mapper/secretagentman
 8. mkdir /mnt/sdcard/secretagentman
-8. mount /dev/mapper/secretagentman /mnt/sdcard/secretagentman
+9. mount /dev/mapper/secretagentman /mnt/sdcard/secretagentman
 
 ### Just to Mount Existing
 1. mknod /dev/loop0 b 7 0
