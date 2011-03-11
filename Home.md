@@ -31,6 +31,15 @@ Or you can download our binary: [cryptsetup (right-click and download)](https://
 
 NexusOne/CM6.1 as root... creating a 50 megabyte "secretagentman.mp3" file on the sdcard to store our encrypted file system. The commands below can be issues via adb shell or terminal and require root permission. We are working on a GUI.
 
+Comments from a reader below:
+/*
+nice instructions on the wiki, two things tho:
+“dd if=/dev/zero of=/mnt/sdcard/secretagentman.mp3 bs=1M count=50000000″
+this creates a 50 TB file on the sdcard. you can see where this would be problematic  and:
+“Change the permissions to root read only on the hidden file /mnt/sdcard/.temp.file”
+nice idea, sadly the sdcard is fat32, which doesn’t support unix-style permissions…
+*/
+
 ### First Time Setup
 1. dd if=/dev/zero of=/mnt/sdcard/secretagentman.mp3 bs=1M count=50000000
 2. mknod /dev/loop0 b 7 0
