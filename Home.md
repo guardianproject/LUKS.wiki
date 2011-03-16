@@ -23,7 +23,7 @@ _Credit and a big thanks to the original community hackers on this effort_
 * AndroidVoid: [[https://androidvoid.wordpress.com/2009/09/30/android-encryption-using-cryptsetup-and-luks/]]
 * sigkill1337: [[http://forum.xda-developers.com/showthread.php?t=866131]]
 
-# Another approach to Android data encryption is Whispercore for the Nexus-S: [[http://www.whispersys.com/whispercore.html]]. While it is closed-source, the developer(s) behind it do have a good reputation for trustworthy software.
+* Another approach to Android data encryption is Whispercore for the Nexus-S: [[http://www.whispersys.com/whispercore.html]]. While it is closed-source, the developer(s) behind it do have a good reputation for trustworthy software.
 
 ## Feedback from the Community
 
