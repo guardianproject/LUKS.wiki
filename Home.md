@@ -23,10 +23,11 @@ _Credit and a big thanks to the original community hackers on this effort_
 
 ## Feedback from the Community
 
-* 3/16: Some notes from [Moxie Marlinspike via Twitter](http://twitter.com/#!/moxie__/status/48075321752289280). We will be looking into these and updating the instructions here as appropriate:
-** "You need to recompile the kernel with support for secure dm-crypt modes and specify those at cryptsetup time."
-** "The trouble you're most likely going to have is with MTD on the data partition, although an MMC might fuck up as well."
-**  "I think you're at minimum going to need a kernel recompile here, and you probably don't want to use loopback on all devices"
+3/16: Some notes from [Moxie Marlinspike via Twitter](http://twitter.com/#!/moxie__/status/48075321752289280). We will be looking into these and updating the instructions here as appropriate:
+
+* "You need to recompile the kernel with support for secure dm-crypt modes and specify those at cryptsetup time."
+* "The trouble you're most likely going to have is with MTD on the data partition, although an MMC might fuck up as well."
+*  "I think you're at minimum going to need a kernel recompile here, and you probably don't want to use loopback on all devices"
 
 ## Build Steps
 * set up the [Android NDK](http://developer.android.com/sdk/ndk/index.html) on your computer
