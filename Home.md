@@ -27,7 +27,7 @@ Or you can download our binary: [cryptsetup (right-click and download)](https://
 
 
 
-##Usage
+##Usage - Encrypted Mount
 
 NexusOne/CM6.1 as root... creating a 50 megabyte "secretagentman.mp3" file on the sdcard to store our encrypted file system. The commands below can be issues via adb shell or terminal and require root permission. We are working on a GUI.
 
@@ -69,3 +69,22 @@ nice idea, sadly the sdcard is fat32, which doesn’t support unix-style permiss
 ### Ways to improve security of file and mount directory
 * Store the file and folder as hidden files: /mnt/sdcard/.temp.file and the mount point /mnt/sdcard/.temp
 * Change the permissions to root read only on the hidden file /mnt/sdcard/.temp.file
+
+## Encrypted Device
+
+Information taken from this thread: [[http://forum.xda-developers.com/showpost.php?p=11616180&postcount=12]]
+
+/dev/block/mtdblock5 is the "userdata" partition. I formatted it and mount it to /encrypted-data during init:
+```
+mount yaffs2 mtd@userdata /encrypted-data nosuid nodev
+```
+The only file on this partition is "data.encrypted" file, which gets created in init.rc as a loopback device:
+```
+exec /system/bin/losetup /dev/block/loop0 /encrypted-data/data.encrypted
+```
+
+Create the "data.encrypted" file on my computer with cryptsetup and losetup, and copied all files from my old unencrypted userdata partition to it and then copied it back as a file to the formated userdata partition.
+
+The sdcard "/dev/block/mmcblk0p2" partition is formated with "cryptsetup luksFormat", I did this also on my computer, saves some time. And then copy everything from the old unencrypted sdcard.
+
+Probably should make a script run during shutdown to cleanly "luksClose" the encrypted partition and then umount them. Not doing this is probably very crazy 
