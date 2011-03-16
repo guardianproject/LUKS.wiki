@@ -70,9 +70,13 @@ The "count=" variable below should create a 50MB file, but you might want to pla
 * Store the file and folder as hidden files: /mnt/sdcard/.temp.file and the mount point /mnt/sdcard/.temp
 * Other ideas?
 
-## Encrypted Device
+## Encrypted Internal UserData Partition
+
+WARNING: This is an advanced usage of LUKS and should only be attempted by experience developers and admins.
 
 Information taken from this thread: [[http://forum.xda-developers.com/showpost.php?p=11616180&postcount=12]]
+
+init.rc and boot app available at: [[https://github.com/guardianproject/LUKS/tree/master/app/boot]]
 
 /dev/block/mtdblock5 is the "userdata" partition. I formatted it and mount it to /encrypted-data during init:
 ```
