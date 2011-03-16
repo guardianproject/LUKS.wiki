@@ -1,3 +1,7 @@
+##Warning
+
+While the LUKS project itself has been put through the paces on Linux desktops and servers, we are still determining the right conditions for its secure use on Android. With the many combinations of hardware, kernels, firmwares and other mods, it is perhaps hard to ever say a mobile environment can be truly secured. That said, we feel this effort is a useful public step forward in providing an increased level of protection for file storage. **At this time, this software should be treated as alpha software and used with a grain of paranoid salt. **
+
 ##What is this?
 
 LUKS is the standard for Linux hard disk encryption. By providing a standard on-disk-format, it does not only facilitate compatibility among distributions, but also provides secure management of multiple user passwords. In contrast to existing solution, LUKS stores all setup necessary setup information in the partition header, enabling the user to transport or migrate his data seamlessly.
