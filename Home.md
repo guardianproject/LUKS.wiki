@@ -29,7 +29,7 @@ Or you can download our binary: [cryptsetup (right-click and download)](https://
 
 ##Usage - Encrypted Mount
 
-NexusOne/CM6.1 as root... creating a 50 megabyte "secretagentman.mp3" file on the sdcard to store our encrypted file system. The commands below can be issues via adb shell or terminal and require root permission. We are working on a GUI.
+Cyanogen ([[http://cyanogenmod.com]]) CM6.x device with root permissions... creating a 50 megabyte "secretagentman.mp3" file on the sdcard to store our encrypted file system. The commands below can be issues via adb shell or terminal and require root permission. We are working on a GUI.
 
 Comments from a reader below:
 /*
