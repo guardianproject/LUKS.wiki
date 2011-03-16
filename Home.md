@@ -60,7 +60,7 @@ The "count=" variable below should create a 50MB file, but you might want to pla
 1. First umount and close (see above)
 2. rm /mnt/sdcard/secretagentman.mp3
 
-## To access from Desktop
+### To access from Desktop
 1. Mount your SDCard via USB on your desktop machine
 2. Use a desktop version of cryptsetup, and follow the "Mount Existing" instructions from above, with step 2 updated to point to the desktop mount location of the "secretagentman.mp3"
 
