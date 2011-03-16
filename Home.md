@@ -1,6 +1,6 @@
 ##Warning
 
-While the LUKS project itself has been put through the paces on Linux desktops and servers, we are still determining the right conditions for its secure use on Android. With the many combinations of hardware, kernels, firmwares and other mods, it is perhaps hard to ever say a mobile environment can be truly secured. That said, we feel this effort is a useful public step forward in providing an increased level of protection for file storage. **At this time, this software should be treated as alpha software and used with a grain of paranoid salt. **
+While the LUKS project itself has been put through the paces on Linux desktops and servers, we are still determining the right conditions for its secure use on Android. With the many combinations of closed hardware, proprietary basebands, multitudes of kernels, firmwares and other mods, it is fairly impossible to guarantee security for any user. That said, we feel this effort is a useful public step forward in providing an increased level of protection for file storage. **At this time, this software should be treated as alpha software and used with a grain of paranoid salt. **
 
 ##What is this?
 
