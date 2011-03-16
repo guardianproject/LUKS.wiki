@@ -29,19 +29,13 @@ Or you can download our binary: [cryptsetup (right-click and download)](https://
 
 ##Usage - Encrypted Mount
 
-Cyanogen ([[http://cyanogenmod.com]]) CM6.x device with root permissions... creating a 50 megabyte "secretagentman.mp3" file on the sdcard to store our encrypted file system. The commands below can be issues via adb shell or terminal and require root permission. We are working on a GUI.
-
-Comments from a reader below:
-/*
-nice instructions on the wiki, two things tho:
-“dd if=/dev/zero of=/mnt/sdcard/secretagentman.mp3 bs=1M count=50000000″
-this creates a 50 TB file on the sdcard. you can see where this would be problematic  and:
-“Change the permissions to root read only on the hidden file /mnt/sdcard/.temp.file”
-nice idea, sadly the sdcard is fat32, which doesn’t support unix-style permissions…
-*/
+For any CyanogenMOD ([[http://cyanogenmod.com]]) CM6.x device... creating a 50 megabyte "secretagentman.mp3" file on the sdcard to store our encrypted file system. The commands below can be issues via adb shell or terminal and require root permission. We are working on a GUI.
 
 ### First Time Setup
-1. dd if=/dev/zero of=/mnt/sdcard/secretagentman.mp3 bs=1M count=50000000
+
+The "count=" variable below should create a 50MB file, but you might want to play around with the value on your system to see.
+
+1. dd if=/dev/zero of=/mnt/sdcard/secretagentman.mp3 bs=1M count=500000
 2. mknod /dev/loop0 b 7 0
 3. losetup /dev/loop0 /mnt/sdcard/secretagentman.mp3
 4. ./cryptsetup luksFormat -c aes-plain /dev/loop0
@@ -52,7 +46,7 @@ nice idea, sadly the sdcard is fat32, which doesn’t support unix-style permiss
 8. mkdir /mnt/sdcard/secretagentman
 9. mount /dev/mapper/secretagentman /mnt/sdcard/secretagentman
 
-### Just to Mount Existing
+### Mount Existing
 1. mknod /dev/loop0 b 7 0
 2. losetup /dev/loop0 /mnt/sdcard/secretagentman.mp3
 3. ./cryptsetup luksOpen /dev/loop0 secretagentman 
@@ -66,9 +60,13 @@ nice idea, sadly the sdcard is fat32, which doesn’t support unix-style permiss
 1. First umount and close (see above)
 2. rm /mnt/sdcard/secretagentman.mp3
 
+## To access from Desktop
+1. Mount your SDCard via USB on your desktop machine
+2. Use a desktop version of cryptsetup, and follow the "Mount Existing" instructions from above, with step 2 updated to point to the desktop mount location of the "secretagentman.mp3"
+
 ### Ways to improve security of file and mount directory
 * Store the file and folder as hidden files: /mnt/sdcard/.temp.file and the mount point /mnt/sdcard/.temp
-* Change the permissions to root read only on the hidden file /mnt/sdcard/.temp.file
+* Other ideas?
 
 ## Encrypted Device
 
