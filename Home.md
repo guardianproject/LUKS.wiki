@@ -38,7 +38,7 @@ _Credit and a big thanks to the original community hackers on this effort_
 * install required software: `sudo apt-get install autoconf automake libtool autopoint git make patch`
 * get the sources: `git clone git://github.com/guardianproject/LUKS.git`
 * `cd LUKS/external`
-* `make NDK_ROOT=/usr/local/android-ndk-r5` (or change the path to where you put the folder)
+* `make NDK_BASE=/usr/local/android-ndk-r5` (or change the path to where you put the folder)
 * `adb push sbin/cryptsetup.static /data/local/cryptsetup`
 * For more info, read the [README](https://github.com/guardianproject/LUKS/blob/master/external/README)
 
