@@ -34,6 +34,7 @@ _Credit and a big thanks to the original community hackers on this effort_
 *  "I think you're at minimum going to need a kernel recompile here, and you probably don't want to use loopback on all devices"
 
 ## Build Steps
+* we build on Ubuntu/Maverick 10.10 i386, it might not work on other platforms
 * set up the [Android NDK](http://developer.android.com/sdk/ndk/index.html) on your computer
 * install required software: `sudo apt-get install autoconf automake libtool autopoint git make patch`
 * get the sources: `git clone git://github.com/guardianproject/LUKS.git`
