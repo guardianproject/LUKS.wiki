@@ -55,7 +55,7 @@ For any CyanogenMOD ([[http://cyanogenmod.com]]) CM6.x device... creating a 50 m
 
 The "count=" variable below should create a 50MB file, but you might want to play around with the value on your system to see.
 
-1. dd if=/dev/zero of=/mnt/sdcard/secretagentman.mp3 bs=1M count=500000
+1. dd if=/dev/zero of=/mnt/sdcard/secretagentman.mp3 bs=1M count=50
 2. mknod /dev/loop0 b 7 0
 3. losetup /dev/loop0 /mnt/sdcard/secretagentman.mp3
 4. ./cryptsetup luksFormat -c aes-plain /dev/loop0
