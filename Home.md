@@ -4,7 +4,7 @@
 
 While the LUKS project itself has been put through the paces on Linux desktops and servers, we are still determining the right conditions for its secure use on Android. With the many combinations of closed hardware, proprietary basebands, multitudes of kernels, firmwares and other mods, it is fairly impossible to guarantee security for any user. That said, we feel this effort is a useful public step forward in providing an increased level of protection for file storage, and exploring the limits of what we can provide as after-market software developers building open-source tools.
 
-You should also review the [FAQ for CryptSetup](http://code.google.com/p/cryptsetup/wiki/FrequentlyAskedQuestions), as it is both enlightening and empowering. ATTENTION: If you are going to read just one thing, make it the section on Backup and Data Recovery. By far the most questions on the cryptsetup mailing list are from people that just managed to somehow format or overwrite the start of their LUKS partitions. In most cases, there is nothing that can be done to help these poor souls recover their data. Make sure you understand the problem and limitations imposed by the LUKS security model BEFORE you face such a disaster!
+You should also review the [FAQ for CryptSetup](https://gitlab.com/cryptsetup/cryptsetup/wikis/FrequentlyAskedQuestions), as it is both enlightening and empowering. ATTENTION: If you are going to read just one thing, make it the section on Backup and Data Recovery. By far the most questions on the cryptsetup mailing list are from people that just managed to somehow format or overwrite the start of their LUKS partitions. In most cases, there is nothing that can be done to help these poor souls recover their data. Make sure you understand the problem and limitations imposed by the LUKS security model BEFORE you face such a disaster!
 
 ##What is this?
 
@@ -16,7 +16,7 @@ We also have provided a compiled binary for non-developers, and are working on a
 
 ##Reference
 
-* Linux Unified Key Setup: [[http://code.google.com/p/cryptsetup/]]
+* Linux Unified Key Setup: [[https://gitlab.com/cryptsetup/cryptsetup]]
 
 _Credit and a big thanks to the original community hackers on this effort_
 
