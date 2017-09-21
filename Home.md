@@ -1,4 +1,4 @@
-##Warning
+## Warning
 
 **At this time, this software should be treated as alpha software and used with a grain of paranoid salt. **
 
@@ -6,7 +6,7 @@ While the LUKS project itself has been put through the paces on Linux desktops a
 
 You should also review the [FAQ for CryptSetup](https://gitlab.com/cryptsetup/cryptsetup/wikis/FrequentlyAskedQuestions), as it is both enlightening and empowering. ATTENTION: If you are going to read just one thing, make it the section on Backup and Data Recovery. By far the most questions on the cryptsetup mailing list are from people that just managed to somehow format or overwrite the start of their LUKS partitions. In most cases, there is nothing that can be done to help these poor souls recover their data. Make sure you understand the problem and limitations imposed by the LUKS security model BEFORE you face such a disaster!
 
-##What is this?
+## What is this?
 
 LUKS is the standard for Linux hard disk encryption. By providing a standard on-disk-format, it does not only facilitate compatibility among distributions, but also provides secure management of multiple user passwords. In contrast to existing solution, LUKS stores all necessary setup information in the partition header, enabling the user to transport or migrate his data seamlessly.
 
@@ -14,7 +14,7 @@ This project is the port of LUKS to Android. We have built upon work from the gr
 
 We also have provided a compiled binary for non-developers, and are working on a user friendly app that will users to create and mount encrypted stores on their internal or external memory. The app project source can be found here: [[https://github.com/guardianproject/LUKS/tree/master/app/LUKSApp]]
 
-##Reference
+## Reference
 
 * Linux Unified Key Setup: [[https://gitlab.com/cryptsetup/cryptsetup]]
 
